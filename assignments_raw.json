@@ -1,0 +1,249 @@
+{
+ "url_86656_resource_course": {
+  "final_url": "chrome-error://chromewebdata/",
+  "text": "Страница недоступна\n\nСайт dl-ibmst.spbstu.ru пока не может обработать этот запрос.\n\nHTTP ERROR 500\nПерезагрузить",
+  "links": []
+ },
+ "assign_MD": {
+  "final_url": "https://dl-ibmst.spbstu.ru/mod/assign/view.php?id=87022",
+  "text": "Требуемые условия завершения\nОткрыто с: четверг, 22 октября 2026, 00:00\nСрок сдачи: четверг, 26 ноября 2026, 00:00\n\nYou have the structure of the charybdotoxin. It has already been converted to pdb.\n\n1. You need to run dynamics for 10 ns for the wild type in the crd-wt directory.\n\n2. Make 3 amino acid substitutions in the wild‑type protein and save them in the crd-mut.pdb file.\n\n3. Run dynamics for 10 ns with the protein with the substitutions in the crd-mut directory.\n\n4. Compare what you have obtained in terms of the parameters rmsd, rmsf, gyrate, hbond (for Protein‑Protein and Protein‑Water), and dssp for crd‑wt and crd‑mut. Draw conclusions.\n\n\t\n md-tutorial-2026.tar.bz2\n29 октября 2026, 08:25\nСостояние ответа\nСостояние ответа на задание\tОтветы на задание еще не представлены\nСостояние оценивания\tНе оценено\nОставшееся время\tЗадание просрочено на: 7 дн. 13 час.\nПоследнее изменение\t-\nКомментарии к ответу\t\nКомментарии (0)\n  К предыдущему разделу\nПерейти на...\nПерейти на...\nФорум\nВебинар в системе MTS-link.ru\nСсылка на ресурсный курс (РАЗМЕЩАЕТ ПРЕПОДАВАТЕЛЬ)\nПравила аттестации по дисциплине\nОценочные средства (примеры оценочных средств)\nОзнакомлен с правилами промежуточной аттестации\nСогласие с итоговой оценкой\nbenchmark\nbench results\nHomology Modeling\nDocking of ligands to HIV1 protease\nPoint amino-acid substitutions via FEP\nInteraction energy between DNA strands\n Следующее мер...  ",
+  "links": [
+   {
+    "t": "Пред.",
+    "h": "https://dl-ibmst.spbstu.ru/mod/url/view.php?id=87190&forceview=1"
+   },
+   {
+    "t": "Ссылка на ресурсный курс (РАЗМЕЩАЕТ ПРЕПОДАВАТЕЛЬ)",
+    "h": "https://dl-ibmst.spbstu.ru/mod/url/view.php?id=86656"
+   },
+   {
+    "t": "benchmark",
+    "h": "https://dl-ibmst.spbstu.ru/mod/resource/view.php?id=87189"
+   },
+   {
+    "t": "bench results",
+    "h": "https://dl-ibmst.spbstu.ru/mod/url/view.php?id=87190"
+   },
+   {
+    "t": "",
+    "h": "https://dl-ibmst.spbstu.ru/mod/url/view.php?id=86656"
+   },
+   {
+    "t": "",
+    "h": "https://dl-ibmst.spbstu.ru/mod/resource/view.php?id=87189"
+   },
+   {
+    "t": "",
+    "h": "https://dl-ibmst.spbstu.ru/mod/url/view.php?id=87190"
+   },
+   {
+    "t": "md-tutorial-2026.tar.bz2",
+    "h": "https://dl-ibmst.spbstu.ru/pluginfile.php/153358/mod_assign/introattachment/0/md-tutorial-2026.tar.bz2?forcedownload=1"
+   }
+  ]
+ },
+ "assign_Homology": {
+  "final_url": "https://dl-ibmst.spbstu.ru/mod/assign/view.php?id=87021",
+  "text": "Требуемые условия завершения\nОткрыто с: четверг, 8 октября 2026, 00:00\nСрок сдачи: четверг, 12 ноября 2026, 00:00\n\nYou are given protein sequences (they are chimeric, assembled from several proteins). Your task is to determine what type of proteins these are, their classification according to EC, and also to build homology models. \n\nUse Blastp to find the most similar proteins against the pdb database: https://blast.ncbi.nlm.nih.gov/Blast.cgi\nUse Swiss-Model to build a homology model: https://swissmodel.expasy.org/interactive\nUse AlphaFold2 to build a homology model: https://colab.research.google.com/github/sokrypton/ColabFold/blob/main/AlphaFold2.ipynb\nUse AlphaFold3 to build a homology model: https://alphafoldserver.com/\nCompare the simulation results of all three methods using PyMOL\nIn the report, indicate what differences exist and describe them\n\n\t\n s1.fasta\n29 октября 2026, 08:20\n\t\n s2.fasta\n29 октября 2026, 08:20\n\t\n s3.fasta\n29 октября 2026, 08:20\n\t\n s4.fasta\n29 октября 2026, 08:20\n\t\n s5.fasta\n29 октября 2026, 08:20\n\t\n s6.fasta\n29 октября 2026, 08:20\n\t\n s7.fasta\n29 октября 2026, 08:20\n\t\n s8.fasta\n29 октября 2026, 08:20\n\t\n s9.fasta\n29 октября 2026, 08:20\n\t\n s10.fasta\n29 октября 2026, 08:20\n\t\n s11.fasta\n29 октября 2026, 08:20\n\t\n s12.fasta\n29 октября 2026, 08:20\n\t\n s13.fasta\n29 октября 2026, 08:20\n\t\n s14.fasta\n29 октября 2026, 08:20\n\t\n s15.fasta\n29 октября 2026, 08:20\nСостояние ответа\nСостояние ответа на задание\tОтветы на задание еще не представлены\nСостояние оценивания\tНе оценено\nОставшееся время\tЗадание просрочено на: 21 дн. 13 час.\nПоследнее изменение\t-\nКомментарии к ответу\t\nКомментарии (0)\n  Предыдущее де... \nПерейти на...\nПерейти на...\nФорум\nВебинар в системе MTS-link.ru\nСсылка на ресурсный курс (РАЗМЕЩАЕТ ПРЕПОДАВАТЕЛЬ)\nПравила аттестации по дисциплине\nОценочные средства (примеры оценочных средств)\nОзнакомлен с правилами промежуточной аттестации\nСогласие с итоговой оценкой\nbenchmark\nbench results\nMolecular Dynamics\nDocking of ligands to HIV1 protease\nPoint amino-acid substitutions via FEP\nInteraction energy between DNA strands\n Следующее мер...  ",
+  "links": [
+   {
+    "t": "Ссылка на ресурсный курс (РАЗМЕЩАЕТ ПРЕПОДАВАТЕЛЬ)",
+    "h": "https://dl-ibmst.spbstu.ru/mod/url/view.php?id=86656"
+   },
+   {
+    "t": "benchmark",
+    "h": "https://dl-ibmst.spbstu.ru/mod/resource/view.php?id=87189"
+   },
+   {
+    "t": "bench results",
+    "h": "https://dl-ibmst.spbstu.ru/mod/url/view.php?id=87190"
+   },
+   {
+    "t": "",
+    "h": "https://dl-ibmst.spbstu.ru/mod/url/view.php?id=86656"
+   },
+   {
+    "t": "",
+    "h": "https://dl-ibmst.spbstu.ru/mod/resource/view.php?id=87189"
+   },
+   {
+    "t": "",
+    "h": "https://dl-ibmst.spbstu.ru/mod/url/view.php?id=87190"
+   },
+   {
+    "t": "s1.fasta",
+    "h": "https://dl-ibmst.spbstu.ru/pluginfile.php/153357/mod_assign/introattachment/0/s1.fasta?forcedownload=1"
+   },
+   {
+    "t": "s2.fasta",
+    "h": "https://dl-ibmst.spbstu.ru/pluginfile.php/153357/mod_assign/introattachment/0/s2.fasta?forcedownload=1"
+   },
+   {
+    "t": "s3.fasta",
+    "h": "https://dl-ibmst.spbstu.ru/pluginfile.php/153357/mod_assign/introattachment/0/s3.fasta?forcedownload=1"
+   },
+   {
+    "t": "s4.fasta",
+    "h": "https://dl-ibmst.spbstu.ru/pluginfile.php/153357/mod_assign/introattachment/0/s4.fasta?forcedownload=1"
+   },
+   {
+    "t": "s5.fasta",
+    "h": "https://dl-ibmst.spbstu.ru/pluginfile.php/153357/mod_assign/introattachment/0/s5.fasta?forcedownload=1"
+   },
+   {
+    "t": "s6.fasta",
+    "h": "https://dl-ibmst.spbstu.ru/pluginfile.php/153357/mod_assign/introattachment/0/s6.fasta?forcedownload=1"
+   },
+   {
+    "t": "s7.fasta",
+    "h": "https://dl-ibmst.spbstu.ru/pluginfile.php/153357/mod_assign/introattachment/0/s7.fasta?forcedownload=1"
+   },
+   {
+    "t": "s8.fasta",
+    "h": "https://dl-ibmst.spbstu.ru/pluginfile.php/153357/mod_assign/introattachment/0/s8.fasta?forcedownload=1"
+   },
+   {
+    "t": "s9.fasta",
+    "h": "https://dl-ibmst.spbstu.ru/pluginfile.php/153357/mod_assign/introattachment/0/s9.fasta?forcedownload=1"
+   },
+   {
+    "t": "s10.fasta",
+    "h": "https://dl-ibmst.spbstu.ru/pluginfile.php/153357/mod_assign/introattachment/0/s10.fasta?forcedownload=1"
+   },
+   {
+    "t": "s11.fasta",
+    "h": "https://dl-ibmst.spbstu.ru/pluginfile.php/153357/mod_assign/introattachment/0/s11.fasta?forcedownload=1"
+   },
+   {
+    "t": "s12.fasta",
+    "h": "https://dl-ibmst.spbstu.ru/pluginfile.php/153357/mod_assign/introattachment/0/s12.fasta?forcedownload=1"
+   },
+   {
+    "t": "s13.fasta",
+    "h": "https://dl-ibmst.spbstu.ru/pluginfile.php/153357/mod_assign/introattachment/0/s13.fasta?forcedownload=1"
+   },
+   {
+    "t": "s14.fasta",
+    "h": "https://dl-ibmst.spbstu.ru/pluginfile.php/153357/mod_assign/introattachment/0/s14.fasta?forcedownload=1"
+   },
+   {
+    "t": "s15.fasta",
+    "h": "https://dl-ibmst.spbstu.ru/pluginfile.php/153357/mod_assign/introattachment/0/s15.fasta?forcedownload=1"
+   }
+  ]
+ },
+ "assign_Docking": {
+  "final_url": "https://dl-ibmst.spbstu.ru/mod/assign/view.php?id=87175",
+  "text": "Требуемые условия завершения\nОткрыто с: четверг, 5 ноября 2026, 00:00\nСрок сдачи: суббота, 5 декабря 2026, 00:00\n\nUse PDBid 2bqv\nPrepare the receptor (remove water, calculate the active site center, remove the ligand) \nUse its ligand A1A to perform docking calculations, assess how well the docking matches the crystallographic data\nUse ligands from the auto directory to perform docking calculations with them, draw conclusions about affinity\nSelect 100 random ligands from the ligs directory (using the randomlig.py script). Calculate docking with them, assess affinity, and compare with native ligands (not only energy, but also the contacts in the active site are of interest).\n\n\n\n\nYou need following software:\n\nPymol (this one should be already installed)\nOpenBabel https://openbabel.org/index.html\nAutodock-vina https://github.com/ccsb-scripps/AutoDock-Vina\nMGL Tools (for use ATD) https://ccsb.scripps.edu/mgltools/downloads/ or use attached files (in case there is download problems)\n\n\n\n\t\n docking-tutor.tar.gz\n5 ноября 2026, 10:15\n\t\n mgltools_win32_1.5.7_Setup.exe\n5 ноября 2026, 10:15\n\t\n mgltools_x86_64Linux2_1.5.7p1.tar.gz\n5 ноября 2026, 10:15\n\t\n mgltools-1.5.7-MacOS-X-Install.dmg\n5 ноября 2026, 10:41\nДобавить ответ на задание\nСостояние ответа\nСостояние ответа на задание\tОтветы на задание еще не представлены\nСостояние оценивания\tНе оценено\nОставшееся время\t1 день 10 час. осталось\n  Предыдущее де... \nПерейти на...\nПерейти на...\nФорум\nВебинар в системе MTS-link.ru\nСсылка на ресурсный курс (РАЗМЕЩАЕТ ПРЕПОДАВАТЕЛЬ)\nПравила аттестации по дисциплине\nОценочные средства (примеры оценочных средств)\nОзнакомлен с правилами промежуточной аттестации\nСогласие с итоговой оценкой\nbenchmark\nbench results\nMolecular Dynamics\nHomology Modeling\nPoint amino-acid substitutions via FEP\nInteraction energy between DNA strands\n Следующее мер...  ",
+  "links": [
+   {
+    "t": "Ссылка на ресурсный курс (РАЗМЕЩАЕТ ПРЕПОДАВАТЕЛЬ)",
+    "h": "https://dl-ibmst.spbstu.ru/mod/url/view.php?id=86656"
+   },
+   {
+    "t": "benchmark",
+    "h": "https://dl-ibmst.spbstu.ru/mod/resource/view.php?id=87189"
+   },
+   {
+    "t": "bench results",
+    "h": "https://dl-ibmst.spbstu.ru/mod/url/view.php?id=87190"
+   },
+   {
+    "t": "",
+    "h": "https://dl-ibmst.spbstu.ru/mod/url/view.php?id=86656"
+   },
+   {
+    "t": "",
+    "h": "https://dl-ibmst.spbstu.ru/mod/resource/view.php?id=87189"
+   },
+   {
+    "t": "",
+    "h": "https://dl-ibmst.spbstu.ru/mod/url/view.php?id=87190"
+   },
+   {
+    "t": "docking-tutor.tar.gz",
+    "h": "https://dl-ibmst.spbstu.ru/pluginfile.php/153576/mod_assign/introattachment/0/docking-tutor.tar.gz?forcedownload=1"
+   },
+   {
+    "t": "mgltools_win32_1.5.7_Setup.exe",
+    "h": "https://dl-ibmst.spbstu.ru/pluginfile.php/153576/mod_assign/introattachment/0/mgltools_win32_1.5.7_Setup.exe?forcedownload=1"
+   },
+   {
+    "t": "mgltools_x86_64Linux2_1.5.7p1.tar.gz",
+    "h": "https://dl-ibmst.spbstu.ru/pluginfile.php/153576/mod_assign/introattachment/0/mgltools_x86_64Linux2_1.5.7p1.tar.gz?forcedownload=1"
+   },
+   {
+    "t": "mgltools-1.5.7-MacOS-X-Install.dmg",
+    "h": "https://dl-ibmst.spbstu.ru/pluginfile.php/153576/mod_assign/introattachment/0/mgltools-1.5.7-MacOS-X-Install.dmg?forcedownload=1"
+   }
+  ]
+ },
+ "assign_FEP": {
+  "final_url": "https://dl-ibmst.spbstu.ru/mod/assign/view.php?id=87629",
+  "text": "Требуемые условия завершения\nОткрыто с: четверг, 19 ноября 2026, 00:00\nСрок сдачи: суббота, 19 декабря 2026, 00:00\n\nWe need to calculate two transitions. For the protein with the mutation, and for the tripeptide with the same mutation. The calculation procedure is as follows:\n\n0. Go to the directory with the laboratory files.\n\n1. Add the mutation:\n\npmx mutate -f protein.pdb -o mutant.pdb -ff amber14sbmut.ff\n\n2. Create the topology. We use the same field (it will be under the number 0)\n\ngmx pdb2gmx -f mutant.pdb -p mutant -o mutant.gro\n\n3. We adjust the topology, making it hybrid\n\npmx gentop -p mutant.top -o m.top -ff amber14sbmut.ff\n\nmv m.top mutant.top\n\nDon’t forget that you need to check that there are no double .ff in the header of the file in the include.\n\n4. Just like for a regular diatomics, we create a box.\n\ngmx editconf -f mutant.gro -o mutant.boxed -d 1 -c -princ\n\n5. Add water\n\ngmx solvate -cp mutant.boxed.gro -cs -p mutant.top -o mutant.solvated\n\n6. Add ions. Note that maxwarn 2 is set!\n\ngmx grompp -f ions.mdp -po ions.mdp -c mutant.solvated.gro -p mutant.top -o mutant.ions -maxwarn 2 \n\ngmx genion -s mutant.ions.tpr -o mutant.ions -conc 0.1 -neutral -p mutant.top \n\n7. Generate input files for energy minimization of state A and state B\n\ngmx grompp -f mdp/em_l0.mdp -po stateA/em_l0.mdp -c mutant.ions.gro -p mutant.top -o stateA/mutant.em.tpr -maxwarn 1 \n\ngmx grompp -f mdp/em_l1.mdp -po stateB/em_l1.mdp -c mutant.ions.gro -p mutant.top -o stateB/mutant.em.tpr -maxwarn 1\n\n8. Minimize the energy for both states\n\ncd stateA/\n\ngmx mdrun -v -deffnm mutant.em \n\ncd ..\n\ncd stateB/\n\ngmx mdrun -v -deffnm mutant.em \n\ncd ..\n\n9. Create files for equilibration for both states\n\ngmx grompp -f mdp/eq_l0.mdp -po stateA/eq_l0.mdp -c stateA/mutant.em.gro  -p mutant.top -o stateA/mutant.eq.tpr -maxwarn 1 \n\ngmx grompp -f mdp/eq_l1.mdp -po stateB/eq_l1.mdp -c stateB/mutant.em.gro -p mutant.top -o stateB/mutant.eq.tpr -maxwarn 1\n\n10. We run equlibration\n\ncd stateA/\n\ngmx mdrun -v -deffnm mutant.eq\n\ncd ..\n\ncd stateB/\n\ngmx mdrun -v -deffnm mutant.eq \n\ncd ..\n\n11. Generate initial frames for fast transitions of their trajectory for state A and B\n\ncd stateA\n\ngmx trjconv -s mutant.eq.tpr -f mutant.eq.trr -b 1000 -dt 10  -nzero 3 -sep -o tr.gro\n\ncd ..\n\ncd stateB\n\ngmx trjconv -s mutant.eq.tpr -f mutant.eq.trr -b 1000 -dt 10  -nzero 3 -sep -o tr.gro \n\ncd ..\n\n12. We create the initial conditions and launch files for transitions between states A and B\n\nfor i in {000..100}; do gmx grompp -f mdp/ti_l0.mdp -po stateA/ti_l0_fr${i}.mdp -c stateA/tr${i}.gro -p mutant.top -o stateA/mutant.ti${i}.tpr -maxwarn 1; done \n\nfor i in {000..100}; do gmx grompp -f mdp/ti_l1.mdp -po stateB/ti_l1_fr${i}.mdp -c stateB/tr${i}.gro -p mutant.top -o stateB/mutant.ti${i}.tpr -maxwarn 1; done \n\n13. Count all transitions for states A and B\n\ncd stateA\n\nfor i in {000..100}; do gmx mdrun -v -deffnm mutant.ti${i} ;done\n\ncd ..\n\ncd stateB\n\nfor i in {000..100}; do gmx mdrun -v -deffnm mutant.ti${i} ;done\n\ncd ..\n\n14. Let’s analyze what we got: pmx analyse -fA stateA/mutant.ti???.xvg -fB stateB/mutant.ti???.xvg \n\n\n\n\nWe do the same for the tripeptide.\n\n\n\n\nYou need to install pmx https://github.com/deGrootLab/pmx\n\n\t\n fep-tutor.tar.gz\n19 ноября 2026, 10:22\nДобавить ответ на задание\nСостояние ответа\nСостояние ответа на задание\tОтветы на задание еще не представлены\nСостояние оценивания\tНе оценено\nОставшееся время\t15 дн. 10 час. осталось\n  Предыдущее де... \nПерейти на...\nПерейти на...\nФорум\nВебинар в системе MTS-link.ru\nСсылка на ресурсный курс (РАЗМЕЩАЕТ ПРЕПОДАВАТЕЛЬ)\nПравила аттестации по дисциплине\nОценочные средства (примеры оценочных средств)\nОзнакомлен с правилами промежуточной аттестации\nСогласие с итоговой оценкой\nbenchmark\nbench results\nMolecular Dynamics\nHomology Modeling\nDocking of ligands to HIV1 protease\nInteraction energy between DNA strands\n Следующее мер...  ",
+  "links": [
+   {
+    "t": "Ссылка на ресурсный курс (РАЗМЕЩАЕТ ПРЕПОДАВАТЕЛЬ)",
+    "h": "https://dl-ibmst.spbstu.ru/mod/url/view.php?id=86656"
+   },
+   {
+    "t": "benchmark",
+    "h": "https://dl-ibmst.spbstu.ru/mod/resource/view.php?id=87189"
+   },
+   {
+    "t": "bench results",
+    "h": "https://dl-ibmst.spbstu.ru/mod/url/view.php?id=87190"
+   },
+   {
+    "t": "",
+    "h": "https://dl-ibmst.spbstu.ru/mod/url/view.php?id=86656"
+   },
+   {
+    "t": "",
+    "h": "https://dl-ibmst.spbstu.ru/mod/resource/view.php?id=87189"
+   },
+   {
+    "t": "",
+    "h": "https://dl-ibmst.spbstu.ru/mod/url/view.php?id=87190"
+   },
+   {
+    "t": "fep-tutor.tar.gz",
+    "h": "https://dl-ibmst.spbstu.ru/pluginfile.php/154311/mod_assign/introattachment/0/fep-tutor.tar.gz?forcedownload=1"
+   }
+  ]
+ },
+ "assign_DNA": {
+  "final_url": "https://dl-ibmst.spbstu.ru/mod/assign/view.php?id=88198",
+  "text": "Требуемые условия завершения\nОткрыто с: четверг, 3 декабря 2026, 00:00\nСрок сдачи: четверг, 17 декабря 2026, 00:00\n\nThe website where you can assemble DNA of an arbitrary sequence is https://web.x3dna-dssr.org/model\n\nNB: The structures from this website have issues, so you will need to rename the residues:\n\nA -> DA\n\nT -> DT\n\nC -> DC\n\nG -> DG\n\n\n\n\nThe easiest way to do this is via the command line in PyMOL.\n\n\n\n\n\n\n\nselect DA, resn A\n\nselect DT, resn T\n\nselect DC, resn C\n\nselect DG, resn G\n\nalter DA, resn=\"DA\"\n\nalter DT, resn=\"DT\"\n\nalter DC, resn=\"DC\"\n\nalter DG, resn=\"DG\"\n\n\n\n\nAfter that, save the file in pdb format\n\nThen, so that gromacs can read these files, for each first residue in the chain, you need to remove the P, OP1, OP2 atoms (simply by deleting the corresponding lines)\n\n\n\n\n\n\n\nHow to actually do the laboratory work:\n\n1. Generate a topology file from the structure\n\ngmx pdb2gmx -f polyA.pdb -o polyA.gro -p polyA.top -ignh\n\n\n\n\n2. Specify the initial cubic box\n\ngmx editconf -f polyA.gro -o polyA.boxed.gro -c -princ -d 1 -bt cubic\n\n\n\n\n3. Using pymol, determine which axis needs to have the box vectors doubled (most likely the X‑axis) and edit the polyA.boxed.gro file accordingly.\n\n4. In the polyA_DNA_chain_A.itp and polyA_DNA_chain_B.itp files, edit the section with POSRES so that it contains POSRES_A and POSRES_B (the files may have different names depending on the initial name of the system).\n\n5. Add water.\n\ngmx solvate -cp polyA.boxed.gro -cs -o polyA.solvated.gro -p polyA.top\n\n\n\n\n6. Add ions\n\ngmx grompp -f neutralize.mdp -po neutralize.mdp -c polyA.solvated.gro -p polyA.top -o polyA.ions -maxwarn 1\n\ngmx genion -s polyA.ions.tpr -p polyA.top -o polyA.ions.gro -conc 0.1 -neutral\n\n\n\n\n7. Minimize the energy\n\ngmx grompp -f em.mdp -po em.mdp -c polyA.ions.gro -p polyA.top -o polyA.em\n\ngmx mdrun -v -deffnm polyA.em\n\n\n\n\n8. Create an index file as described above (the goal is to have separate groups for chain A and chain B\n\n\n\n\n9. The first stage of balancing\n\ngmx grompp -f pr.mdp -po pr.mdp -c polyA.em.gro -r polyA.em.gro -p polyA.top -o polyA.pr \n\ngmx mdrun -v -deffnm polyA.pr\n\n\n\n\n10. Check the pull.mdp and umbrella.mdp files to ensure that the group names for chain A and chain B match those in the index file. (in my case, they are called DA and DT)\n\n11. Run the DNA pull:\n\ngmx grompp -f pull.mdp -po pull.mdp -c polyA.pr.gro -r polyA.pr.gro -p polyA.top -o polyA.pull -n index.ndx \n\ngmx mdrun -v -deffnm polyA.pull\n\n\n\n\n\n\n\n12. Generate starting files for umbrella sampling\n\ngmx trjconv -s polyA.pull.tpr -f polyA.pull.trr -pbc mol -ur compact -sep -dt 2 -nzero 3 -o polyA.pull.gro\n\n\n\n\n\n\n\n13. Generate launch files for umbrella\n\nfor i in {000..125}; do gmx grompp -f umbrella.mdp -po umbrella.mdp -c polyA.pull${i}.gro -r polyA.pull${i}.gro -p polyA.top -o polyA.umbrella${i} -n index.ndx; done\n\n\n\n\n\n\n\n14. Run umbrella\n\nfor i in {000..125}; do gmx mdrun -v -deffnm polyA.umbrella${i}; done\n\n\n\n\n\n\n\nAfter everything has been calculated, we analyze the data using gmx wham.\n\nA. We collect the file names of the topologies into the file tpr-files.dat.\n\nB. We collect the file names *umbrella*pullf.xvg into the file pullf-files.dat.\n\nC. We run the analysis:\n\ngmx wham -it tpr-files.dat -if pullf-files.dat -o -hist -temp 310\n\n\n\n\nPS plot.py can draw your profiles!\n\n\t\n dna-umbrella.tar.gz\n3 декабря 2026, 11:51\nДобавить ответ на задание\nСостояние ответа\nСостояние ответа на задание\tОтветы на задание еще не представлены\nСостояние оценивания\tНе оценено\nОставшееся время\t13 дн. 10 час. осталось\n  Предыдущее де... \nПерейти на...\nПерейти на...\nФорум\nВебинар в системе MTS-link.ru\nСсылка на ресурсный курс (РАЗМЕЩАЕТ ПРЕПОДАВАТЕЛЬ)\nПравила аттестации по дисциплине\nОценочные средства (примеры оценочных средств)\nОзнакомлен с правилами промежуточной аттестации\nСогласие с итоговой оценкой\nbenchmark\nbench results\nMolecular Dynamics\nHomology Modeling\nDocking of ligands to HIV1 protease\nPoint amino-acid substitutions via FEP",
+  "links": [
+   {
+    "t": "Ссылка на ресурсный курс (РАЗМЕЩАЕТ ПРЕПОДАВАТЕЛЬ)",
+    "h": "https://dl-ibmst.spbstu.ru/mod/url/view.php?id=86656"
+   },
+   {
+    "t": "benchmark",
+    "h": "https://dl-ibmst.spbstu.ru/mod/resource/view.php?id=87189"
+   },
+   {
+    "t": "bench results",
+    "h": "https://dl-ibmst.spbstu.ru/mod/url/view.php?id=87190"
+   },
+   {
+    "t": "",
+    "h": "https://dl-ibmst.spbstu.ru/mod/url/view.php?id=86656"
+   },
+   {
+    "t": "",
+    "h": "https://dl-ibmst.spbstu.ru/mod/resource/view.php?id=87189"
+   },
+   {
+    "t": "",
+    "h": "https://dl-ibmst.spbstu.ru/mod/url/view.php?id=87190"
+   },
+   {
+    "t": "dna-umbrella.tar.gz",
+    "h": "https://dl-ibmst.spbstu.ru/pluginfile.php/155153/mod_assign/introattachment/0/dna-umbrella.tar.gz?forcedownload=1"
+   }
+  ]
+ }
+}
